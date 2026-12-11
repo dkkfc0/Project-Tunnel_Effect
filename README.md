@@ -1,4 +1,3 @@
-
 ## 1. Туннельный эффект. Проект подготовил студент Б26-222 Клочковский Даниил 
 
 ## 2. Описание проекта
@@ -59,4 +58,4 @@ data/       # JSON с параметрами и NPY с массивами x, V, 
 
 ## 5. Демонстрация результата.
 
-![Демонстрация работы](results/quantum_tunneling (2).gif)
+<img width="1000" height="500" alt="quantum_tunneling (2)" src="https://github.com/user-attachments/assets/8ed445d7-9951-492b-829d-c5d489cb135f" />
